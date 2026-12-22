@@ -1,5 +1,209 @@
 [
   {
+    "edicao": "2026-12-22",
+    "destaque": "Assinatura digital obrigatória, Guias pendentes do TISS e Desfazer recebimento com histórico",
+    "modulo": "Prontuário",
+    "tipo": "Novidade",
+    "titulo": "Assinatura digital obrigatória do prontuário",
+    "resumo": "A clínica pode exigir o prontuário assinado digitalmente, e o profissional assina os pendentes de uma vez.",
+    "texto": "Para clínicas que quiserem exigir a assinatura digital, em Conta › Configurações gerais › aba Atendimento, a linha \"Prontuário assinado digitalmente\" define para quais profissões ela é obrigatória. O atendimento sempre é finalizado, e o prontuário não assinado fica pendente por até 48 horas; passado esse prazo, o profissional assina os pendentes antes de iniciar um novo atendimento. Os pendentes podem ser assinados de uma vez, com BirdID ou VidaAS e uma única autenticação.",
+    "tutorial": "https://ajuda.communicare.com.br/tutoriais/como-assinar-digitalmente-documentos-e-o-prontuario/",
+    "status": "Publicado",
+    "ordem": 1
+  },
+  {
+    "edicao": "2026-12-22",
+    "destaque": null,
+    "modulo": "Financeiro",
+    "tipo": "Melhoria",
+    "titulo": "Desfazer recebimento com histórico",
+    "resumo": "Desfazer um recebimento mantém o lançamento no Extrato, com o estorno, quem desfez e o motivo.",
+    "texto": "Ao desfazer um recebimento, o lançamento original continua no Extrato e entra um estorno na data em que foi desfeito, com quem desfez, quando e o motivo; meses anteriores não mudam. Em Configurações gerais, a clínica escolhe quem pode desfazer recebimentos (todos ou só administradores) e se o motivo é obrigatório. Se o agendamento tiver nota fiscal emitida, o sistema avisa e oferece cancelar a nota.",
+    "tutorial": "https://ajuda.communicare.com.br/tutoriais/como-lancar-um-recebimento/",
+    "status": "Publicado",
+    "ordem": 3
+  },
+  {
+    "edicao": "2026-12-22",
+    "destaque": null,
+    "modulo": "Configurações",
+    "tipo": "Melhoria",
+    "titulo": "Histórico de alterações nos convênios",
+    "resumo": "O cadastro de convênios mostra quem alterou cada configuração, quando e o que mudou.",
+    "texto": "Em Configurações › Convênios, o novo botão \"Histórico\" mostra quem alterou cada configuração do convênio, quando e o que mudou (valor anterior e valor novo), como versão TISS, Nº ANS, CNPJ, planos e dados do executante. O histórico começa a partir desta atualização.",
+    "tutorial": "https://ajuda.communicare.com.br/tutoriais/como-cadastrar-os-convenios-atendidos/",
+    "status": "Publicado",
+    "ordem": 6
+  },
+  {
+    "edicao": "2026-12-22",
+    "destaque": null,
+    "modulo": "Agenda",
+    "tipo": "Melhoria",
+    "titulo": "Aviso de agenda bloqueada na Sala de espera",
+    "resumo": "A Sala de espera avisa quando a agenda do profissional está bloqueada no dia, com o período e o motivo.",
+    "texto": "Quando a agenda do profissional está bloqueada no dia aberto na Sala de espera, aparece um aviso no topo com o período e o motivo do bloqueio; na sala com vários profissionais, um aviso único lista quem está bloqueado. Também não é mais possível encaixar paciente em horário bloqueado, e o aviso não impede dar presença nem atender quem já estava agendado.",
+    "tutorial": "https://ajuda.communicare.com.br/tutoriais/como-navegar-pela-sala-de-espera/",
+    "status": "Publicado",
+    "ordem": 7
+  },
+  {
+    "edicao": "2026-12-22",
+    "destaque": null,
+    "modulo": "Agenda",
+    "tipo": "Melhoria",
+    "titulo": "CPF e carteirinha prontos para copiar",
+    "resumo": "As informações do agendamento mostram o CPF do paciente e a carteirinha do convênio, com botão de copiar.",
+    "texto": "Ao abrir um agendamento já criado (pela Agenda, Sala de espera ou lista TISS), o CPF do paciente aparece ao lado da data de nascimento e, nos agendamentos de convênio, a carteirinha aparece entre Convênio e Procedimento, cada um com um botão de copiar. O CPF é copiado só com os números.",
+    "tutorial": null,
+    "status": "Publicado",
+    "ordem": 8
+  },
+  {
+    "edicao": "2026-12-22",
+    "destaque": null,
+    "modulo": "Financeiro",
+    "tipo": "Melhoria",
+    "titulo": "Campanhas com inativação programada e cancelamento de vouchers",
+    "resumo": "Campanhas podem ser inativadas numa data programada, e vouchers não usados podem ser cancelados na tela.",
+    "texto": "Em Financeiro › Descontos › Campanhas, o campo \"Data de inativação programada\" faz a campanha ser inativada sozinha na virada do dia escolhido. Na aba \"Ativos\" do Histórico de utilização, o administrador pode cancelar, informando o motivo, um voucher comprado que o paciente não vai usar; o voucher deixa de valer, inclusive na agenda online, e o histórico registra quem cancelou, quando e por quê.",
+    "tutorial": null,
+    "status": "Publicado",
+    "ordem": 10
+  },
+  {
+    "edicao": "2026-12-22",
+    "destaque": null,
+    "modulo": "Configurações",
+    "tipo": "Melhoria",
+    "titulo": "Filtro por perfil e exportação de usuários",
+    "resumo": "A lista de usuários pode ser filtrada por perfil e exportada para Excel com as permissões de cada um.",
+    "texto": "Em Conta › Usuários, dá para filtrar a lista por perfil (médico, recepcionista etc.) e exportar para Excel o resultado da busca, com todas as páginas e as permissões de cada usuário. Só quem já acessa a tela de Usuários pode exportar.",
+    "tutorial": "https://ajuda.communicare.com.br/tutoriais/como-incluir-usuarios-na-conta/",
+    "status": "Publicado",
+    "ordem": 11
+  },
+  {
+    "edicao": "2026-12-22",
+    "destaque": null,
+    "modulo": "Mensagens",
+    "tipo": "Melhoria",
+    "titulo": "Horário de Brasília nas mensagens ao paciente",
+    "resumo": "As mensagens automáticas ao paciente passam a indicar que o horário é o de Brasília.",
+    "texto": "As mensagens automáticas de agendamento, confirmação, lembrete e teleconsulta passam a mostrar \"(Horário de Brasília)\" logo depois do horário, por exemplo \"25/05 às 16:40 (Horário de Brasília)\". O restante do texto não muda.",
+    "tutorial": null,
+    "status": "Publicado",
+    "ordem": 12
+  },
+  {
+    "edicao": "2026-12-22",
+    "destaque": null,
+    "modulo": "Prontuário",
+    "tipo": "Melhoria",
+    "titulo": "Painel da Mevo maior na prescrição",
+    "resumo": "O painel de prescrição com a Mevo no SOAP ficou maior e mostra mais medicamentos de uma vez.",
+    "texto": "Para clínicas que prescrevem com a Mevo, o painel de prescrição em SOAP › Plano passa a aproveitar a altura da tela, mostrando mais medicamentos de uma vez e com menos rolagem. Em telas pequenas, ele nunca fica menor que antes.",
+    "tutorial": null,
+    "status": "Publicado",
+    "ordem": 13
+  },
+  {
+    "edicao": "2026-12-22",
+    "destaque": null,
+    "modulo": "Filas",
+    "tipo": "Ajuste",
+    "titulo": "Pronto Atendimento online respeita o horário",
+    "resumo": "Fora do horário de funcionamento, o paciente não consegue mais pagar nem entrar na fila do Pronto Atendimento.",
+    "texto": "Pacientes conseguiam pagar e entrar na fila do Pronto Atendimento online depois do horário de fechamento configurado. Agora, fora do horário, o paciente vê o horário de funcionamento e não consegue pagar nem entrar na fila, e quem já estava na fila no fechamento é atendido normalmente. Se um PIX for pago depois do fechamento, o acesso vale para o próximo horário, e o paciente pode cancelar para receber o estorno.",
+    "tutorial": null,
+    "status": "Publicado",
+    "ordem": 17
+  },
+  {
+    "edicao": "2026-12-22",
+    "destaque": null,
+    "modulo": "Agenda",
+    "tipo": "Ajuste",
+    "titulo": "Reagendar pela Sala de espera com os horários da Agenda",
+    "resumo": "Ao reagendar pela Sala de espera, os horários disponíveis são os mesmos da Agenda.",
+    "texto": "Ao reagendar pela Sala de espera (botão \"i\" › Editar agendamento › campo \"Início\"), horários com paciente sumiam da lista mesmo quando a clínica permite agendar no mesmo horário. Agora a lista de horários é igual à da Agenda, também na sala com vários profissionais.",
+    "tutorial": null,
+    "status": "Publicado",
+    "ordem": 18
+  },
+  {
+    "edicao": "2026-12-22",
+    "destaque": null,
+    "modulo": "Agenda online",
+    "tipo": "Ajuste",
+    "titulo": "Remarcação online na especialidade certa",
+    "resumo": "Na agenda online, a remarcação abre na especialidade certa do profissional, com os horários disponíveis.",
+    "texto": "Ao remarcar pela agenda online uma consulta com profissional de mais de uma especialidade, a tela abria sempre na primeira especialidade, muitas vezes sem horários, e o paciente não conseguia trocar. Agora, quando só uma especialidade atende o procedimento, a remarcação abre nela; quando há várias, o paciente escolhe.",
+    "tutorial": null,
+    "status": "Publicado",
+    "ordem": 19
+  },
+  {
+    "edicao": "2026-12-22",
+    "destaque": null,
+    "modulo": "Filas",
+    "tipo": "Ajuste",
+    "titulo": "Gestor de filas com o mesmo total do relatório",
+    "resumo": "O total de atendimentos finalizados no Gestor de filas passa a bater com o Relatório Administrativo.",
+    "texto": "O número de atendimentos finalizados no Gestor de filas era diferente do que aparecia no Relatório Administrativo. Agora o Gestor de filas conta como finalizados exatamente os atendimentos finalizados no sistema, com o mesmo número do relatório.",
+    "tutorial": null,
+    "status": "Publicado",
+    "ordem": 21
+  },
+  {
+    "edicao": "2026-12-22",
+    "destaque": null,
+    "modulo": "Prontuário",
+    "tipo": "Ajuste",
+    "titulo": "Botão Adicionar volta a criar modelos do SOAP",
+    "resumo": "O botão Adicionar volta a criar modelos pessoais do SOAP para todos os profissionais.",
+    "texto": "Para alguns profissionais, clicar em \"Adicionar\" em Personalização › SOAP (anamnese, atestado, exames e outros) não fazia nada. Agora o botão abre a criação do modelo em todas as abas, para qualquer profissional.",
+    "tutorial": null,
+    "status": "Publicado",
+    "ordem": 22
+  },
+  {
+    "edicao": "2026-12-22",
+    "destaque": null,
+    "modulo": "Teleconsulta",
+    "tipo": "Ajuste",
+    "titulo": "Teleconsulta sem aviso falso de \"sem internet\"",
+    "resumo": "Com a chamada conectada, a teleconsulta não mostra mais o aviso de \"sem conexão com a internet\".",
+    "texto": "Em alguns computadores, a teleconsulta mostrava a tela \"Você está sem conexão com a internet\" mesmo com a chamada funcionando, cobrindo o vídeo. Agora o aviso só aparece quando a conexão cai de verdade e some sozinho quando a internet volta.",
+    "tutorial": null,
+    "status": "Publicado",
+    "ordem": 23
+  },
+  {
+    "edicao": "2026-12-22",
+    "destaque": null,
+    "modulo": "Relatórios",
+    "tipo": "Ajuste",
+    "titulo": "Peso e altura no relatório de IMC",
+    "resumo": "O relatório de IMC da Central de Exportações volta a trazer o peso e a altura.",
+    "texto": "O relatório de IMC gerado pela Central de Exportações vinha sem o peso. Agora a planilha traz as colunas Peso (kg) e Altura (cm), entre a data da aferição e o resultado do IMC.",
+    "tutorial": null,
+    "status": "Publicado",
+    "ordem": 24
+  },
+  {
+    "edicao": "2026-12-22",
+    "destaque": null,
+    "modulo": "Segurança",
+    "tipo": "Ajuste",
+    "titulo": "Aviso de espera no \"Esqueceu a senha?\"",
+    "resumo": "Ao pedir o link de nova senha muitas vezes seguidas, a tela diz quanto tempo esperar.",
+    "texto": "Ao pedir a troca de senha muitas vezes seguidas, a tela mostrava \"Ocorreu um erro de conexão\". Agora ela explica que o limite de pedidos foi atingido e quanto tempo esperar para pedir de novo, também pelo \"Esqueceu a senha?\" da tela de login.",
+    "tutorial": null,
+    "status": "Publicado",
+    "ordem": 25
+  },
+  {
     "edicao": "2026-12-15",
     "destaque": "Verificação em duas etapas, Central de Exportações e Faixa de idade por procedimento",
     "modulo": "Segurança",
@@ -244,6 +448,18 @@
     "destaque": null,
     "modulo": "Mensagens",
     "tipo": "Ajuste",
+    "titulo": "Confirmar e cancelar pela mensagem voltam a funcionar",
+    "resumo": "O botão de confirmar no e-mail e o de cancelar no WhatsApp voltam a funcionar.",
+    "texto": "No e-mail de confirmação de consulta, o botão \"Confirmar atendimento\" chegava sem link. Agora ele confirma a consulta direto pelo e-mail, e os e-mails de confirmação e de lembrete voltam a mostrar a imagem da clínica no topo. Na mensagem automática de confirmação pelo WhatsApp com botões, o \"Cancelar\" mostrava \"Link inválido ou já utilizado\" e não cancelava. Agora a consulta é cancelada e o cancelamento aparece na agenda.",
+    "tutorial": null,
+    "status": "Publicado",
+    "ordem": 10
+  },
+  {
+    "edicao": "2026-12-08",
+    "destaque": null,
+    "modulo": "Mensagens",
+    "tipo": "Ajuste",
     "titulo": "Mensagens automáticas mais confiáveis",
     "resumo": "Quando um envio automático falha, o sistema tenta de novo, sem mandar em dobro e sem perder mensagens.",
     "texto": "Mudamos a forma como o sistema dispara mensagens e rotinas automáticas, como a mensagem de agendamento realizado, o WhatsApp depois do atendimento e da falta, aniversário e boas-vindas, avisos de cuidados e confirmação de pagamentos. Quando um envio falha, o sistema tenta de novo, sem mandar em dobro e sem perder nada se o sistema reiniciar. Na agenda online com pagamento, a mensagem de agendamento realizado só sai depois que o pagamento é confirmado, e no Relatório de Envios aparecem como \"Pendente\" só os aniversários de hoje e amanhã (os mais à frente ficam como \"Cancelado\" e voltam a \"Pendente\" na véspera).",
@@ -310,6 +526,18 @@
     "tutorial": null,
     "status": "Publicado",
     "ordem": 16
+  },
+  {
+    "edicao": "2026-12-08",
+    "destaque": null,
+    "modulo": "Segurança",
+    "tipo": "Ajuste",
+    "titulo": "Senha nova libera o login na hora",
+    "resumo": "Depois de redefinir a senha pelo link do e-mail, a senha nova funciona na hora.",
+    "texto": "Quem errava a senha várias vezes e redefinia pelo link do e-mail continuava bloqueado por alguns minutos, e a senha nova parecia não funcionar. Agora a redefinição pelo link libera o login na hora. Link vencido ou já usado não libera.",
+    "tutorial": null,
+    "status": "Publicado",
+    "ordem": 17
   },
   {
     "edicao": "2026-12-01",
@@ -845,11 +1073,11 @@
     "modulo": "Financeiro",
     "tipo": "Melhoria",
     "titulo": "Campanhas inativas disponíveis para consulta",
+    "resumo": null,
     "texto": "Em Financeiro › Descontos › Campanhas, a aba de inativas ganhou o botão Visualizar, que abre a campanha encerrada com todos os dados e o histórico de utilização, só para consulta, sem edição.",
     "tutorial": null,
     "status": "Publicado",
-    "ordem": 1,
-    "resumo": null
+    "ordem": 1
   },
   {
     "edicao": "2026-11-03",
@@ -857,11 +1085,11 @@
     "modulo": "Relatórios",
     "tipo": "Melhoria",
     "titulo": "Profissional que salvou o formulário na planilha",
+    "resumo": null,
     "texto": "Ao exportar a planilha em Dashboard › Formulários, aparece uma nova coluna, ao lado do time de saúde, com o nome do profissional que salvou cada formulário.",
     "tutorial": null,
     "status": "Publicado",
-    "ordem": 2,
-    "resumo": null
+    "ordem": 2
   },
   {
     "edicao": "2026-11-03",
@@ -869,11 +1097,11 @@
     "modulo": "Benefícios",
     "tipo": "Novidade",
     "titulo": "Clube de Benefícios disponível para a clínica",
+    "resumo": null,
     "texto": "Com o Clube de Benefícios habilitado, os administradores passam a ver o menu do clube, a carteirinha do paciente pode ser conferida pelo QR Code sem login e os termos do clube ficam visíveis antes da assinatura.",
     "tutorial": null,
     "status": "Publicado",
-    "ordem": 3,
-    "resumo": null
+    "ordem": 3
   },
   {
     "edicao": "2026-11-03",
@@ -881,11 +1109,11 @@
     "modulo": "Notas fiscais",
     "tipo": "Ajuste",
     "titulo": "Cancelamento de nota fiscal voltou a funcionar",
+    "resumo": null,
     "texto": "Depois que as prefeituras passaram a usar o portal da NFS-e Nacional, não era possível cancelar a nota pela Communicare: era preciso cancelar direto no portal e refazer a nota. O cancelamento pela Communicare voltou a funcionar: a nota fica como Cancelada no sistema e, se o portal recusar (por exemplo, fora do prazo legal), aparece uma mensagem explicando o motivo.",
     "tutorial": null,
     "status": "Publicado",
-    "ordem": 5,
-    "resumo": null
+    "ordem": 5
   },
   {
     "edicao": "2026-11-03",
@@ -893,11 +1121,11 @@
     "modulo": "Mensagens",
     "tipo": "Ajuste",
     "titulo": "Links de formulário inteiros no iPhone",
+    "resumo": null,
     "texto": "Uma atualização do WhatsApp feita pela Meta passou a cortar, no iPhone, os links de formulário de pré-atendimento, de documento e de pagamento, e o paciente não conseguia abrir a página. Corrigimos: os links novos chegam inteiros e clicáveis, e os antigos continuam funcionando.",
     "tutorial": null,
     "status": "Publicado",
-    "ordem": 6,
-    "resumo": null
+    "ordem": 6
   },
   {
     "edicao": "2026-11-03",
@@ -905,11 +1133,11 @@
     "modulo": "Agenda",
     "tipo": "Ajuste",
     "titulo": "Guia SADT em consultas com procedimento associado",
+    "resumo": null,
     "texto": "Em agendamentos de consulta por convênio com um procedimento associado (por exemplo, consulta com bioimpedância), o sistema só oferecia a guia de consulta. Agora o botão da guia SADT aparece nesses agendamentos, e a guia é emitida com o procedimento associado.",
     "tutorial": null,
     "status": "Publicado",
-    "ordem": 7,
-    "resumo": null
+    "ordem": 7
   },
   {
     "edicao": "2026-10-27",
@@ -917,11 +1145,11 @@
     "modulo": "Financeiro",
     "tipo": "Novidade",
     "titulo": "Histórico de estornos",
+    "resumo": null,
     "texto": "Uma nova tela no Financeiro reúne os estornos feitos, sem precisar entrar na plataforma do banco. Dá para buscar por nome completo ou CPF do paciente, período e situação, e ver o valor pago, o valor estornado, quem pediu, o motivo, a situação (solicitado, confirmado ou com falha) e o comprovante, quando houver. O acesso segue a mesma permissão de quem pode fazer estornos.",
     "tutorial": null,
     "status": "Publicado",
-    "ordem": 1,
-    "resumo": null
+    "ordem": 1
   },
   {
     "edicao": "2026-10-27",
@@ -929,11 +1157,11 @@
     "modulo": "Prontuário",
     "tipo": "Melhoria",
     "titulo": "Vários arquivos de uma vez nos resultados de exames",
+    "resumo": null,
     "texto": "Na tela de resultados de exames do atendimento, você seleciona e anexa vários arquivos de uma só vez, em vez de um por um. Também dá para arrastar uma imagem do WhatsApp Web direto para a janela de anexo, sem baixar antes.",
     "tutorial": null,
     "status": "Publicado",
-    "ordem": 2,
-    "resumo": null
+    "ordem": 2
   },
   {
     "edicao": "2026-10-27",
@@ -941,11 +1169,11 @@
     "modulo": "Prontuário",
     "tipo": "Melhoria",
     "titulo": "CNS do paciente nos modelos",
+    "resumo": null,
     "texto": "O Cartão Nacional de Saúde (CNS) do paciente pode ser inserido nos modelos de documento como dado automático, puxado do cadastro, em Personalização › Meus modelos. Se o paciente não tiver CNS cadastrado, o documento mostra \"não informado\".",
     "tutorial": null,
     "status": "Publicado",
-    "ordem": 3,
-    "resumo": null
+    "ordem": 3
   },
   {
     "edicao": "2026-10-27",
@@ -953,11 +1181,11 @@
     "modulo": "Mensagens",
     "tipo": "Melhoria",
     "titulo": "Nome social nas mensagens automáticas",
+    "resumo": null,
     "texto": "Quando o paciente tem nome social cadastrado, as mensagens automáticas (WhatsApp, SMS e e-mail) passam a usar esse nome, respeitando como a pessoa prefere ser chamada. Vale para todos os tipos de mensagem, sem precisar mudar nenhum modelo; sem nome social, continua o nome do cadastro.",
     "tutorial": null,
     "status": "Publicado",
-    "ordem": 4,
-    "resumo": null
+    "ordem": 4
   },
   {
     "edicao": "2026-10-27",
@@ -965,11 +1193,11 @@
     "modulo": "Benefícios",
     "tipo": "Melhoria",
     "titulo": "Clube de Benefícios: pagamento mais seguro",
+    "resumo": null,
     "texto": "No Clube de Benefícios, a assinatura só é ativada depois que o pagamento é confirmado, por Pix ou cartão, e fechar a tela sem pagar não cria assinatura. O paciente passa a receber o aviso das próximas mensalidades, e quem paga por Pix também é vinculado automaticamente ao convênio do clube, como já acontecia no cartão.",
     "tutorial": null,
     "status": "Publicado",
-    "ordem": 5,
-    "resumo": null
+    "ordem": 5
   },
   {
     "edicao": "2026-10-27",
@@ -977,11 +1205,11 @@
     "modulo": "Teleconsulta",
     "tipo": "Ajuste",
     "titulo": "Link da teleconsulta inteiro no WhatsApp",
+    "resumo": null,
     "texto": "Uma atualização do WhatsApp feita pela Meta passou a cortar os links enviados nas mensagens, e o link da teleconsulta chegava incompleto para o paciente. Corrigimos, e o link volta a chegar inteiro e clicável.",
     "tutorial": null,
     "status": "Publicado",
-    "ordem": 8,
-    "resumo": null
+    "ordem": 8
   },
   {
     "edicao": "2026-10-27",
@@ -989,11 +1217,11 @@
     "modulo": "Notas fiscais",
     "tipo": "Ajuste",
     "titulo": "IBS e CBS na nota fiscal",
+    "resumo": null,
     "texto": "Em cidades que já adotaram o novo modelo de nota fiscal de serviço da Reforma Tributária, a prefeitura recusava a nota porque as informações de IBS e CBS não eram enviadas. Agora o sistema envia esses dados automaticamente na emissão, e a nota volta a ser aceita.",
     "tutorial": null,
     "status": "Publicado",
-    "ordem": 10,
-    "resumo": null
+    "ordem": 10
   },
   {
     "edicao": "2026-10-27",
@@ -1001,11 +1229,11 @@
     "modulo": "Financeiro",
     "tipo": "Ajuste",
     "titulo": "Botão Concluir na Sala Multi",
+    "resumo": null,
     "texto": "No lançamento de pagamento pela Sala Multi, ao remover um procedimento que não foi realizado, o botão Concluir sumia e não dava para finalizar o pagamento. Agora o botão continua visível depois de remover ou adicionar procedimentos, e o pagamento é registrado com o valor certo.",
     "tutorial": null,
     "status": "Publicado",
-    "ordem": 11,
-    "resumo": null
+    "ordem": 11
   },
   {
     "edicao": "2026-10-27",
@@ -1013,11 +1241,11 @@
     "modulo": "Conversas",
     "tipo": "Ajuste",
     "titulo": "Mensagens automáticas após trocar a conexão do WhatsApp",
+    "resumo": null,
     "texto": "Quando a clínica trocava a conexão do WhatsApp no Conversas (por exemplo, da não oficial para a oficial), as mensagens automáticas já programadas, como a confirmação de consulta, davam erro, e o botão Reenviar também falhava. Agora, ao trocar a conexão, as mensagens das consultas dos próximos 7 dias são recriadas automaticamente pela conexão nova, e o Reenviar passa a usar a conexão atual.",
     "tutorial": null,
     "status": "Publicado",
-    "ordem": 12,
-    "resumo": null
+    "ordem": 12
   },
   {
     "edicao": "2026-10-20",
@@ -1025,11 +1253,11 @@
     "modulo": "Mensagens",
     "tipo": "Novidade",
     "titulo": "Aviso por WhatsApp quando a consulta é cancelada",
+    "resumo": null,
     "texto": "Em Conta › Disparos de mensagem há dois novos gatilhos para avisar o paciente pelo WhatsApp quando o agendamento é cancelado: um que deixa os encaixes de fora e outro que inclui os encaixes. A mensagem sai minutos, horas ou dias depois do cancelamento, seja ele feito pela clínica, pelo paciente ou por integração, e só para agendamentos que estavam confirmados. Disponível para quem tem a integração de WhatsApp ativa.",
     "tutorial": null,
     "status": "Publicado",
-    "ordem": 1,
-    "resumo": null
+    "ordem": 1
   },
   {
     "edicao": "2026-10-20",
@@ -1037,11 +1265,11 @@
     "modulo": "Mensagens",
     "tipo": "Melhoria",
     "titulo": "Dia da semana nas mensagens automáticas",
+    "resumo": null,
     "texto": "Os modelos de mensagens automáticas ganharam um novo dado dinâmico com o dia da semana do agendamento (ex.: \"08/10/2026, quinta-feira\"). Isso ajuda o paciente a conferir a data e evita que ele compareça no dia errado.",
     "tutorial": null,
     "status": "Publicado",
-    "ordem": 2,
-    "resumo": null
+    "ordem": 2
   },
   {
     "edicao": "2026-10-20",
@@ -1049,11 +1277,11 @@
     "modulo": "Mensagens",
     "tipo": "Melhoria",
     "titulo": "Envio programado em minutos, horas ou dias",
+    "resumo": null,
     "texto": "Em Conta › Disparo de mensagens, você define quando a mensagem sai em minutos, horas ou dias, antes ou depois do evento (ex.: \"30 minutos antes da consulta\", \"1 dia depois do atendimento\"). Nos disparos de atendimento finalizado, cadastro e falta, a opção deixou de ficar presa em \"horas depois\", e o campo Gatilho ganhou busca.",
     "tutorial": null,
     "status": "Publicado",
-    "ordem": 3,
-    "resumo": null
+    "ordem": 3
   },
   {
     "edicao": "2026-10-20",
@@ -1061,11 +1289,11 @@
     "modulo": "Configurações",
     "tipo": "Novidade",
     "titulo": "Nova área de Integrações",
+    "resumo": null,
     "texto": "Em Configurações › Integrações, o dono ou o administrador da conta gera e consulta o token de integração e acessa a documentação das integrações, sem depender do nosso suporte. Os demais usuários não veem esse menu.",
     "tutorial": null,
     "status": "Publicado",
-    "ordem": 4,
-    "resumo": null
+    "ordem": 4
   },
   {
     "edicao": "2026-10-20",
@@ -1073,11 +1301,11 @@
     "modulo": "Pacientes",
     "tipo": "Melhoria",
     "titulo": "CNS na importação de pacientes",
+    "resumo": null,
     "texto": "A importação de pacientes por planilha passa a aceitar o número do Cartão Nacional de Saúde (CNS), que já entra preenchido no cadastro de cada paciente importado.",
     "tutorial": null,
     "status": "Publicado",
-    "ordem": 5,
-    "resumo": null
+    "ordem": 5
   },
   {
     "edicao": "2026-10-20",
@@ -1085,11 +1313,11 @@
     "modulo": "Relatórios",
     "tipo": "Melhoria",
     "titulo": "Coluna CNS no relatório administrativo",
+    "resumo": null,
     "texto": "Em Relatórios › Administrativo, aba Agendamento e atendimento, aparece a coluna CNS com o número do Cartão Nacional de Saúde do paciente, também na planilha exportada. Pacientes sem o CNS no cadastro aparecem com \"-\".",
     "tutorial": null,
     "status": "Publicado",
-    "ordem": 6,
-    "resumo": null
+    "ordem": 6
   },
   {
     "edicao": "2026-10-20",
@@ -1097,11 +1325,11 @@
     "modulo": "Conversas",
     "tipo": "Melhoria",
     "titulo": "Conexão do WhatsApp oficial mais clara",
+    "resumo": null,
     "texto": "No Communicare Conversas, as orientações para conectar o WhatsApp oficial e as mensagens de erro durante a conexão ficaram mais claras, para você saber o que fazer em cada etapa.",
     "tutorial": null,
     "status": "Publicado",
-    "ordem": 7,
-    "resumo": null
+    "ordem": 7
   },
   {
     "edicao": "2026-10-20",
@@ -1109,11 +1337,11 @@
     "modulo": "Conversas",
     "tipo": "Novidade",
     "titulo": "Boleto para pagar o Communicare Conversas",
+    "resumo": null,
     "texto": "O Communicare Conversas agora pode ser pago por boleto, que também aceita Pix, além de cartão e Pix Automático. O módulo é liberado na hora da contratação, e a tela mostra o aviso de pagamento pendente, com o botão Pagar agora, até o boleto ser quitado.",
     "tutorial": null,
     "status": "Publicado",
-    "ordem": 8,
-    "resumo": null
+    "ordem": 8
   },
   {
     "edicao": "2026-10-20",
@@ -1121,11 +1349,11 @@
     "modulo": "Pacientes",
     "tipo": "Desempenho",
     "titulo": "Busca de pacientes mais rápida",
+    "resumo": null,
     "texto": "A busca de pacientes por nome, nome social e CPF, na tela de pacientes e na agenda, ficou bem mais rápida, principalmente em clínicas com muitos cadastros. Em um dos casos medidos, o tempo caiu de cerca de 14 segundos para menos de 1, com os mesmos resultados.",
     "tutorial": null,
     "status": "Publicado",
-    "ordem": 9,
-    "resumo": null
+    "ordem": 9
   },
   {
     "edicao": "2026-10-20",
@@ -1133,11 +1361,11 @@
     "modulo": "Prontuário",
     "tipo": "Ajuste",
     "titulo": "Agendamento no percurso assistencial",
+    "resumo": null,
     "texto": "Alguns agendamentos finalizados apareciam na agenda, na sala de espera e nos relatórios, mas não no percurso assistencial da folha de rosto do paciente. Agora eles voltam a aparecer ali também.",
     "tutorial": null,
     "status": "Publicado",
-    "ordem": 10,
-    "resumo": null
+    "ordem": 10
   },
   {
     "edicao": "2026-10-20",
@@ -1145,11 +1373,11 @@
     "modulo": "Prontuário",
     "tipo": "Ajuste",
     "titulo": "Rolagem dos anexos do paciente",
+    "resumo": null,
     "texto": "A barra de rolagem da lista de anexos do paciente não funcionava. Voltou a funcionar, e todos os arquivos ficam acessíveis.",
     "tutorial": null,
     "status": "Publicado",
-    "ordem": 11,
-    "resumo": null
+    "ordem": 11
   },
   {
     "edicao": "2026-10-20",
@@ -1157,11 +1385,11 @@
     "modulo": "Notas fiscais",
     "tipo": "Melhoria",
     "titulo": "PIS/COFINS na nota fiscal",
+    "resumo": null,
     "texto": "Para atender à nova exigência fiscal (NT-007), as notas emitidas pela Communicare passam a informar a situação tributária de PIS/COFINS. Clínicas fora do Simples Nacional escolhem essa situação na configuração de nota fiscal, com orientação da contabilidade; sem isso, a emissão mostra uma mensagem explicando o que preencher. Para quem é do Simples Nacional, nada muda.",
     "tutorial": null,
     "status": "Publicado",
-    "ordem": 15,
-    "resumo": null
+    "ordem": 15
   },
   {
     "edicao": "2026-10-13",
@@ -1169,11 +1397,11 @@
     "modulo": "Agenda",
     "tipo": "Novidade",
     "titulo": "Documentos da consulta por e-mail",
+    "resumo": null,
     "texto": "Na busca de agendamentos, a equipe administrativa pode enviar ao paciente, por e-mail, os documentos emitidos na consulta, sem ter acesso ao conteúdo desses documentos. Assim a recepção atende o pedido de segunda via e o sigilo do que foi emitido é preservado.",
     "tutorial": null,
     "status": "Publicado",
-    "ordem": 1,
-    "resumo": null
+    "ordem": 1
   },
   {
     "edicao": "2026-10-13",
@@ -1181,11 +1409,11 @@
     "modulo": "Configurações",
     "tipo": "Melhoria",
     "titulo": "Campo CBO para nível técnico",
+    "resumo": null,
     "texto": "O campo CBO (Classificação Brasileira de Ocupações), que já existia para os profissionais de nível superior, agora aparece também para os de nível técnico, nas configurações do usuário. Com isso, todos os profissionais podem ter a ocupação registrada no cadastro.",
     "tutorial": null,
     "status": "Publicado",
-    "ordem": 2,
-    "resumo": null
+    "ordem": 2
   },
   {
     "edicao": "2026-10-13",
@@ -1193,11 +1421,11 @@
     "modulo": "Filas",
     "tipo": "Melhoria",
     "titulo": "Silenciar o aviso de entrada de pacientes nas Filas",
+    "resumo": null,
     "texto": "Nas Filas, um novo botão permite silenciar o aviso de entrada de pacientes, para quem prefere acompanhar a chegada só pela tela.",
     "tutorial": null,
     "status": "Publicado",
-    "ordem": 3,
-    "resumo": null
+    "ordem": 3
   },
   {
     "edicao": "2026-10-13",
@@ -1205,11 +1433,11 @@
     "modulo": "Prontuário",
     "tipo": "Desempenho",
     "titulo": "Histórico de atendimentos mais rápido",
+    "resumo": null,
     "texto": "Corrigimos a lentidão ao abrir o histórico de atendimentos do paciente, que agora carrega mais rápido.",
     "tutorial": null,
     "status": "Publicado",
-    "ordem": 4,
-    "resumo": null
+    "ordem": 4
   },
   {
     "edicao": "2026-10-13",
@@ -1217,11 +1445,11 @@
     "modulo": "Agenda online",
     "tipo": "Desempenho",
     "titulo": "Agenda online mais rápida",
+    "resumo": null,
     "texto": "Na agenda online, a lista de procedimentos, particulares e de convênio, aparece mais rápido para o paciente na hora de escolher o que vai agendar.",
     "tutorial": null,
     "status": "Publicado",
-    "ordem": 5,
-    "resumo": null
+    "ordem": 5
   },
   {
     "edicao": "2026-10-13",
@@ -1229,11 +1457,11 @@
     "modulo": "Filas",
     "tipo": "Desempenho",
     "titulo": "Chamar paciente nas Filas ficou mais rápido",
+    "resumo": null,
     "texto": "Chamar o próximo paciente nas Filas ficou mais rápido, com menos espera entre o clique e a chamada.",
     "tutorial": null,
     "status": "Publicado",
-    "ordem": 6,
-    "resumo": null
+    "ordem": 6
   },
   {
     "edicao": "2026-10-13",
@@ -1241,11 +1469,11 @@
     "modulo": "Prontuário",
     "tipo": "Ajuste",
     "titulo": "Compartilhar pedidos de exame no percurso assistencial",
+    "resumo": null,
     "texto": "No percurso assistencial, o botão de compartilhar pedidos de exame, em Emitir documento, não funcionava. Voltou a funcionar.",
     "tutorial": null,
     "status": "Publicado",
-    "ordem": 8,
-    "resumo": null
+    "ordem": 8
   },
   {
     "edicao": "2026-10-06",
@@ -1253,11 +1481,11 @@
     "modulo": "Agenda",
     "tipo": "Novidade",
     "titulo": "Reservas para consulta assistida",
+    "resumo": null,
     "texto": "Para clínicas que usam a funcionalidade de agendadores: agora é possível reservar horários da agenda para consultas assistidas, aquelas marcadas pelo agendador da unidade. As reservas são criadas em Configurações › Horários. Na agenda, os horários reservados ganham contorno e etiqueta próprios, a agenda online respeita as reservas e, na sala de espera, o atendimento aparece identificado com a unidade.",
     "tutorial": null,
     "status": "Publicado",
-    "ordem": 1,
-    "resumo": null
+    "ordem": 1
   },
   {
     "edicao": "2026-10-06",
@@ -1265,11 +1493,11 @@
     "modulo": "Agenda",
     "tipo": "Melhoria",
     "titulo": "Editar bloqueios pelo menu da Agenda",
+    "resumo": null,
     "texto": "O atalho do menu Agenda ganhou o botão de editar bloqueios, para você ajustar bloqueios de horário já criados com menos cliques.",
     "tutorial": null,
     "status": "Publicado",
-    "ordem": 2,
-    "resumo": null
+    "ordem": 2
   },
   {
     "edicao": "2026-10-06",
@@ -1277,11 +1505,11 @@
     "modulo": "Pacientes",
     "tipo": "Desempenho",
     "titulo": "Busca de pacientes com filtros mais rápida",
+    "resumo": null,
     "texto": "A lista de pacientes carrega mais rápido quando você aplica filtros. Otimizamos a busca por trás dessa tela, e os resultados continuam os mesmos.",
     "tutorial": null,
     "status": "Publicado",
-    "ordem": 3,
-    "resumo": null
+    "ordem": 3
   },
   {
     "edicao": "2026-10-06",
@@ -1289,11 +1517,11 @@
     "modulo": "Configurações",
     "tipo": "Desempenho",
     "titulo": "Tela de procedimentos abre mais rápido",
+    "resumo": null,
     "texto": "A tela de procedimentos ficou mais leve: eliminamos consultas repetidas que o sistema fazia ao abri-la, e ela passou a carregar mais rápido.",
     "tutorial": null,
     "status": "Publicado",
-    "ordem": 4,
-    "resumo": null
+    "ordem": 4
   },
   {
     "edicao": "2026-10-06",
@@ -1301,11 +1529,11 @@
     "modulo": "Agenda",
     "tipo": "Ajuste",
     "titulo": "Paciente visível depois de editar o agendamento",
+    "resumo": null,
     "texto": "Em alguns casos, depois de salvar uma alteração no agendamento, o paciente deixava de aparecer na lista. Corrigimos, e agora o paciente continua visível normalmente após a edição.",
     "tutorial": null,
     "status": "Publicado",
-    "ordem": 5,
-    "resumo": null
+    "ordem": 5
   },
   {
     "edicao": "2026-10-06",
@@ -1313,11 +1541,11 @@
     "modulo": "Prontuário",
     "tipo": "Ajuste",
     "titulo": "Impressão pela folha de rosto do paciente",
+    "resumo": null,
     "texto": "Ao imprimir um documento emitido pela Communicare a partir da folha de rosto do paciente, aparecia uma tela em branco. A impressão voltou a funcionar normalmente.",
     "tutorial": null,
     "status": "Publicado",
-    "ordem": 6,
-    "resumo": null
+    "ordem": 6
   },
   {
     "edicao": "2026-10-06",
@@ -1325,11 +1553,11 @@
     "modulo": "Prontuário",
     "tipo": "Ajuste",
     "titulo": "Encaminhamentos na unificação de prontuários",
+    "resumo": null,
     "texto": "Ao unificar dois cadastros do mesmo paciente, os encaminhamentos não eram levados para o prontuário que permanece. Agora eles são transferidos junto com o restante do histórico.",
     "tutorial": null,
     "status": "Publicado",
-    "ordem": 7,
-    "resumo": null
+    "ordem": 7
   },
   {
     "edicao": "2026-10-06",
@@ -1337,11 +1565,11 @@
     "modulo": "Pagamento online",
     "tipo": "Ajuste",
     "titulo": "Convênio TISS fora do pagamento online",
+    "resumo": null,
     "texto": "Agendamentos com procedimento de convênio faturado por TISS estavam entrando no pagamento online, como se fossem particulares. Agora esses agendamentos ficam fora do pagamento online.",
     "tutorial": null,
     "status": "Publicado",
-    "ordem": 8,
-    "resumo": null
+    "ordem": 8
   },
   {
     "edicao": "2026-10-06",
@@ -1349,11 +1577,11 @@
     "modulo": "Mensagens",
     "tipo": "Ajuste",
     "titulo": "Modelos de mensagem visíveis logo após o cadastro",
+    "resumo": null,
     "texto": "Os modelos de mensagem novos só apareciam na tela depois de aprovados. Agora aparecem assim que são cadastrados, ainda enquanto aguardam a aprovação.",
     "tutorial": null,
     "status": "Publicado",
-    "ordem": 11,
-    "resumo": null
+    "ordem": 11
   },
   {
     "edicao": "2026-10-06",
@@ -1361,10 +1589,10 @@
     "modulo": "Relatórios",
     "tipo": "Ajuste",
     "titulo": "Exportação inclui profissionais inativados",
+    "resumo": null,
     "texto": "A exportação de atendimentos deixava de fora os atendimentos feitos por profissionais que já foram inativados. Agora eles entram na planilha, e o histórico exportado fica completo.",
     "tutorial": null,
     "status": "Publicado",
-    "ordem": 13,
-    "resumo": null
+    "ordem": 13
   }
 ]
